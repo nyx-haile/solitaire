@@ -1,0 +1,33 @@
+Optimal moves consist of
+
+
+Extremely high probability optimal moves
+All moves to the foundations (Ace stack)
+
+
+High-probability optimal moves
+Exposed King (covering stack) to lowest section
+clearing a set from the draw (playing a multiple of 3 cards)
+Ace to the foundation from the draw
+
+low-probability optimal moves
+card to the stacks from the draw?
+King to the empty space
+moving a card from the empty space
+
+
+
+misc notes
+can pick and then drop card from draw?
+
+organise cards into hierarchy
+spade-heart
+club-diamond
+
+move cards with prio from lowest to highest
+secondary prio is most to least cards
+
+shuffle strategies
+
+build
+total tracker
